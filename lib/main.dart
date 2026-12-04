@@ -373,3 +373,4 @@ class HomePage extends StatelessWidget {
     );
   }
 }
+;
